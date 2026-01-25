@@ -5,7 +5,7 @@ We introduce and analyze the elastic implicit full waveform inversion (EIFWI) of
 
 
 Prediction history for $V_{p}$
-<img src="https://github.com/Tianze1992/RNN_IFWI/blob/main/saved_files/vp_inversion_history.png" width="2000">
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 Prediction history for $V_{s}$
 <img src="https://github.com/Tianze1992/RNN_IFWI/blob/main/saved_files/vs_inversion_history.png" width="2000">
 Prediction history for $\rho$
