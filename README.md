@@ -38,11 +38,11 @@ Prediction history of $V_p$, $V_s$, and density $\rho$ for the salt model.
 
 ## Results for CO2 Monitoring
 
-Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO$_2$ monitoring **without** multiphysics joint inversion.
+Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO2 monitoring **without** multiphysics joint inversion.
 
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_no_MTPJ.jpeg" width="2000">
 
-Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO$_2$ monitoring **with** multiphysics joint inversion.
+Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO2 monitoring **with** multiphysics joint inversion.
 
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_MTPJ.jpeg" width="2000">
 
