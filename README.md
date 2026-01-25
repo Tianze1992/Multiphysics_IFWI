@@ -36,6 +36,9 @@ Prediction history of $V_p$, $V_s$, and density $\rho$ for the salt model.
 
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 
+Prediction history of density model inversion reuslts with different level of the gravity data, Figure (a) uses no gravity data, which the values in side the salt model is apparently wrong, while the one uses the gravity data properly is correct (e) 
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/rho_s_ratio_compare%20(1).png" width="2000">
+
 ## Results for CO2 Monitoring
 
 Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO2 monitoring **without** multiphysics joint inversion.
