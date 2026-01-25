@@ -28,14 +28,22 @@ The code is implemented in Python and requires the following dependencies:
 - SciPy  
 - Matplotlib  
 
-GPU acceleration using CUDA is highly recommended to achieve faster convergence for the inversion experiments.
+After setting up the software environment, the code can be run directly using the provided Jupyter Notebook files. GPU acceleration using CUDA is highly recommended to achieve faster convergence for the inversion experiments.
 
-Prediction history for $V_{p}$, $V_{s}$, and density $\rho$ for salt model
+## Results for the Salt Model
+
+Prediction history of $V_p$, $V_s$, and density $\rho$ for the salt model.
+
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 
-Time-lapse results for $V_{p}$, $V_{s}$, density $\rho$, and resistivity $\rho_{e}$ for $CO_{2}$ monitoring without multiphysics joint inversion
-<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_no_MTPJ.jpeg" width="2000">
+## Results for CO$_2$ Monitoring
 
-Time-lapse results for $V_{p}$, $V_{s}$, density $\rho$, and resistivity $\rho_{e}$ for $CO_{2}$ monitoring with multiphysics joint inversion
-<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_MTPJ.jpeg" width="2000">
+Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO$_2$ monitoring **without** multiphysics joint inversion.
+
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapse_phase_1_noise_no_MTPJ.jpeg" width="2000">
+
+Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO$_2$ monitoring **with** multiphysics joint inversion.
+
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapse_phase_1_noise_MTPJ.jpeg" width="2000">
+
 
