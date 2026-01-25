@@ -36,7 +36,7 @@ Prediction history of $V_p$, $V_s$, and density $\rho$ for the salt model.
 
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 
-## Results for CO$_2$ Monitoring
+## Results for CO2 Monitoring
 
 Time-lapse results of $V_p$, $V_s$, density $\rho$, and resistivity $\rho_e$ for CO$_2$ monitoring **without** multiphysics joint inversion.
 
