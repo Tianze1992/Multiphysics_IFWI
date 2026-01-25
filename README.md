@@ -18,13 +18,6 @@ In the proposed framework:
 
 Numerical experiments demonstrate that the proposed approach can effectively recover the spatial migration of injected CO₂ plumes. The joint inversion accelerates convergence for density and resistivity models and improves the recovery of seismic velocity models (Vp and Vs) through shared network representations. Under non-ideal conditions characterized by high noise levels and survey inconsistencies, the method yields more robust and interpretable inversion results compared to conventional seismic-only FWI.
 
-
-Prediction history for $V_{p}$, $V_{s}$, and density $\rho$
-<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
-Prediction history for $V_{s}$
-#### The elastic models used in the notbook can be downloaded from the following link.
-#### https://drive.google.com/drive/folders/1hF5ra9MhIh5KZF5Jb4BK1Yw_1AKfKFKR?usp=sharing
-
 ## Requirements
 
 The code is implemented in Python and requires the following dependencies:
@@ -35,5 +28,8 @@ The code is implemented in Python and requires the following dependencies:
 - SciPy  
 - Matplotlib  
 
-GPU acceleration using CUDA is optional but recommended to achieve faster convergence for the inversion experiments.
+GPU acceleration using CUDA is highly recommended to achieve faster convergence for the inversion experiments.
+
+Prediction history for $V_{p}$, $V_{s}$, and density $\rho$
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 
