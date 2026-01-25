@@ -1,6 +1,4 @@
-# MLP-based implicit full waveform inversion
-## This is the demo code for the MLP-based implicit full waveform inversion
-# Deep Neural Network–Based Multiphysics Joint Full Waveform Inversion for Time-Lapse CO₂ Monitoring
+# Deep Neural Network–Based Multiphysics Joint Full Waveform Inversion
 
 This repository provides an open-source implementation of a deep neural network (DNN)–based multiphysics joint inversion framework for time-lapse CO₂ monitoring. The method integrates seismic full waveform inversion (FWI) with complementary geophysical data, including gravity and electrical resistivity, to improve the robustness and interpretability of subsurface property estimation under realistic field conditions.
 
