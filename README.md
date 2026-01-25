@@ -33,9 +33,9 @@ GPU acceleration using CUDA is highly recommended to achieve faster convergence 
 Prediction history for $V_{p}$, $V_{s}$, and density $\rho$ for salt model
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 
-Prediction history for $V_{p}$, $V_{s}$, and density $\rho$ for salt model
-<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_no_MTPJ.jpeg" width="500">
+Time-lapse results for $V_{p}$, $V_{s}$, density $\rho$, and resistivity $\rho_{e}$ for $CO_{2}$ monitoring without multiphysics joint inversion
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_no_MTPJ.jpeg" width="2000">
 
-Prediction history for $V_{p}$, $V_{s}$, and density $\rho$ for salt model
-<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_MTPJ.jpeg" width="500">
+Time-lapse results for $V_{p}$, $V_{s}$, density $\rho$, and resistivity $\rho_{e}$ for $CO_{2}$ monitoring with multiphysics joint inversion
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/time_lapes_phase_1_noise_MTPJ.jpeg" width="2000">
 
