@@ -30,6 +30,9 @@ The code is implemented in Python and requires the following dependencies:
 
 GPU acceleration using CUDA is highly recommended to achieve faster convergence for the inversion experiments.
 
-Prediction history for $V_{p}$, $V_{s}$, and density $\rho$
+Prediction history for $V_{p}$, $V_{s}$, and density $\rho$ for salt model
+<img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
+
+Prediction history for $V_{p}$, $V_{s}$, and density $\rho$ for salt model
 <img src="https://github.com/Tianze1992/Multiphysics_IFWI/blob/main/joint_inversion_gravity_1e-5%20(1).png" width="2000">
 
